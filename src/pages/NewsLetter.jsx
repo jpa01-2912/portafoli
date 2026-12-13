@@ -12,7 +12,7 @@ export default function NewsLetter() {
         {
             id: 2,
             titulo: "Novedades en React",
-            contenido: "React 18 ha sido lanzado con nuevas características emocionantes, incluyendo la capacidad de renderizado concurrente y mejoras en el rendimiento. ¡Es un gran momento para explorar estas nuevas funcionalidades!"
+            contenido: "React 19 ha sido lanzado con nuevas características emocionantes, incluyendo la capacidad de renderizado concurrente y mejoras en el rendimiento. ¡Es un gran momento para explorar estas nuevas funcionalidades!"
         },
         {
             id: 3,
@@ -29,6 +29,7 @@ export default function NewsLetter() {
     return (
         <section className="newsletter">
             <h1>Bienvenido a la newsletter de DigitalEvolution</h1>
+            <p>¡Suscríbete para recibir las últimas novedades!</p>
             {noticias.map(noticia => (
                 <article key={noticia.id}>
                     <h2>{noticia.titulo}</h2>
