@@ -12,10 +12,10 @@ export default function App() {
   return (
     <div>
       <nav>
-       <button onClick={() => setPagina("inicio")}>Inicio</button>
-       <button onClick={() => setPagina("contacto")}>Contacto</button>
-       <button onClick={() => setPagina("newsletter")}>Newsletter</button>
-       <button onClick={() => setPagina("proyectos")}>Proyectos</button> 
+       <button onClick={() => setPagina("inicio")} style={{ margin: "10px" }}>Inicio</button>
+       <button onClick={() => setPagina("contacto")} style={{ margin: "10px" }}>Contacto</button>
+       <button onClick={() => setPagina("newsletter")} style={{ margin: "10px" }}>Newsletter</button>
+       <button onClick={() => setPagina("proyectos")} style={{ margin: "10px" }}>Proyectos</button> 
       </nav>
       <main>
         {pagina === "inicio" && <Inicio setPagina={setPagina}/>}
@@ -23,6 +23,7 @@ export default function App() {
         {pagina === "newsletter" && <NewsLetter />}
         {pagina === "proyectos" && <Proyectos />}
       </main>
+      <br />
       <Footer />
     </div>
   );
