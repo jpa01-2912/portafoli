@@ -63,3 +63,22 @@ form br { display: none; }
 input, textarea { padding: 8px; font: inherit; }
 
 footer { text-align: center; padding: 20px; }
+
+@media (max-width: 600px) {
+  nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  main { padding: 12px; }
+
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.2rem; }
+
+  .tarjeta, .newsletter article { padding: 14px; }
+
+  button { padding: 12px; }
+
+  /* evita que un correo o enlace largo se salga */
+  p, a { overflow-wrap: anywhere; }
+}
