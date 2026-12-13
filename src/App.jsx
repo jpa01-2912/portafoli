@@ -17,7 +17,7 @@ export default function App() {
        <button onClick={() => setPagina("proyectos")}>Proyectos</button> 
       </nav>
       <main>
-        {pagina === "inicio" && <Inicio />}
+        {pagina === "inicio" && <Inicio setPagina={setPagina}/>}
         {pagina === "contacto" && <Contacto />}
         {pagina === "newsletter" && <NewsLetter />}
         {pagina === "proyectos" && <Proyectos />}
