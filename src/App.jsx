@@ -4,6 +4,7 @@ import Inicio from './pages/Inicio'
 import Contacto from './pages/Contacto'
 import NewsLetter from './pages/NewsLetter'
 import Proyectos from './pages/Proyectos'
+import Footer from './components/Footer'
 
 export default function App() {
   const [pagina, setPagina] = useState("inicio");
@@ -22,6 +23,7 @@ export default function App() {
         {pagina === "newsletter" && <NewsLetter />}
         {pagina === "proyectos" && <Proyectos />}
       </main>
+      <Footer />
     </div>
   );
 };
