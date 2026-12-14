@@ -12,6 +12,7 @@ nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
   gap: 10px;
   padding: 15px;
   background: #19883a;
@@ -37,7 +38,7 @@ main {
 }
 
 .tarjeta, .newsletter article {
-  background: white;
+  background: var(--tarjeta);
   border-radius: 10px;
   padding: 20px;
   margin-bottom: 16px;
@@ -53,16 +54,66 @@ main {
 }
 
 .tecnologias li {
-  background: #dbeafe;
+  color: #1f2937;
+  background: #dcfce7;
   border-radius: 20px;
   padding: 4px 14px;
 }
 
-form { display: flex; flex-direction: column; gap: 8px; }
-form br { display: none; }
-input, textarea { padding: 8px; font: inherit; }
+form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 8px; 
+}
 
-footer { text-align: center; padding: 20px; }
+form br { 
+  display: none; 
+}
+
+input, textarea { 
+  padding: 8px; 
+  font: inherit; 
+}
+
+footer { 
+  text-align: center; 
+  padding: 20px; 
+}
+
+.app {
+  --fondo: #f4f6f8;
+  --texto: #1f2937;
+  --tarjeta: white;
+  min-height: 100vh;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+.app.oscuro {
+  --fondo: #0f172a;
+  --texto: #e5e7eb;
+  --tarjeta: #1e293b;
+}
+
+select {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border: 2px solid var(--principal);
+  border-radius: 6px;
+  background: var(--tarjeta);
+  color: var(--texto);
+}
+
+.buscador {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  border: 2px solid var(--principal);
+  border-radius: 20px;
+  background: var(--tarjeta);
+  color: var(--texto);
+}
 
 @media (max-width: 600px) {
   nav {
@@ -75,10 +126,18 @@ footer { text-align: center; padding: 20px; }
   h1 { font-size: 1.6rem; }
   h2 { font-size: 1.2rem; }
 
-  .tarjeta, .newsletter article { padding: 14px; }
+  .tarjeta, .newsletter article { 
+    padding: 14px; 
+  }
 
   button { padding: 12px; }
 
+  .boton-modo { 
+    grid-column: 1 / -1; 
+  }
+
   /* evita que un correo o enlace largo se salga */
-  p, a { overflow-wrap: anywhere; }
+  p, a { 
+    overflow-wrap: anywhere; 
+  }
 }

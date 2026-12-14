@@ -1,5 +1,5 @@
 import './App.css'
-import { useState} from "react";
+import { useState, useEffect } from "react";
 import Inicio from './pages/Inicio'
 import Contacto from './pages/Contacto'
 import NewsLetter from './pages/NewsLetter'
@@ -7,15 +7,21 @@ import Proyectos from './pages/Proyectos'
 import Footer from './components/Footer'
 
 export default function App() {
+  const [oscuro, setOscuro] = useState(localStorage.getItem("modoOscuro") === "true");
   const [pagina, setPagina] = useState("inicio");
 
+  useEffect(() => {
+    localStorage.setItem("modoOscuro", oscuro);
+  }, [oscuro]);
+
   return (
-    <div>
+    <div className={oscuro ? "app oscuro" : "app"}>
       <nav>
-       <button onClick={() => setPagina("inicio")} style={{ margin: "10px" }}>Inicio</button>
-       <button onClick={() => setPagina("contacto")} style={{ margin: "10px" }}>Contacto</button>
-       <button onClick={() => setPagina("newsletter")} style={{ margin: "10px" }}>Newsletter</button>
-       <button onClick={() => setPagina("proyectos")} style={{ margin: "10px" }}>Proyectos</button> 
+        <button className="boton-modo" onClick={() => setOscuro(!oscuro)}> {oscuro ? "Modo Claro" : "Modo Oscuro"}</button>
+        <button onClick={() => setPagina("inicio")}>Inicio</button>
+        <button onClick={() => setPagina("contacto")}>Contacto</button>
+        <button onClick={() => setPagina("newsletter")}>Newsletter</button>
+        <button onClick={() => setPagina("proyectos")}>Proyectos</button> 
       </nav>
       <main>
         {pagina === "inicio" && <Inicio setPagina={setPagina}/>}
