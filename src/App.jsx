@@ -17,7 +17,10 @@ export default function App() {
   return (
     <div className={oscuro ? "app oscuro" : "app"}>
       <nav>
-        <button className="boton-modo" onClick={() => setOscuro(!oscuro)}> {oscuro ? "Modo Claro" : "Modo Oscuro"}</button>
+        <button className="boton-modo" onClick={() => setOscuro(!oscuro)}>
+          <i className={oscuro ? "fa-solid fa-sun" : "fa-solid fa-moon"}></i>
+          {oscuro ? " Modo claro" : " Modo oscuro"}
+        </button>
         <button onClick={() => setPagina("inicio")}>Inicio</button>
         <button onClick={() => setPagina("contacto")}>Contacto</button>
         <button onClick={() => setPagina("newsletter")}>Newsletter</button>

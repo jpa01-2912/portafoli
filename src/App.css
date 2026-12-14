@@ -115,6 +115,29 @@ select {
   color: var(--texto);
 }
 
+.ventana {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(400px, 90%);
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--tarjeta);
+  color: var(--texto);
+  box-shadow: 0 0 0 100vmax #0009;
+}
+
+.grid-1, .grid-2 { 
+  display: grid; gap: 16px; 
+}
+.grid-1 { 
+  grid-template-columns: 1fr; 
+}
+.grid-2 { 
+  grid-template-columns: 1fr 1fr; 
+}
+
 @media (max-width: 600px) {
   nav {
     display: grid;

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Primer portafolio",
+    "descripcion": "Proyecto de 2º Integración Gráfica",
+    "tecnologias": "HTML, CSS",
+    "enlace": "https://jpa01-2912.github.io/CV_Jairo_Prats_Albal/"
+  },
+  {
+    "id": 2,
+    "titulo": "Portafolio personal",
+    "descripcion": "Web en React con navegación entre páginas, publicada en Netlify.",
+    "tecnologias": "React, JavaScript, CSS",
+    "enlace": "https://github.com/jpa01-2912/portafoli"
+  }
+]
