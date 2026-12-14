@@ -28,7 +28,7 @@ export default function Proyectos() {
     });
     const [seleccionado, setSeleccionado] = useState(null);
     const [vista, setVista] = useState("grid-1");
-    const handleClose = () => {
+    function handleClose() {
         setSeleccionado(null);
     };
 
